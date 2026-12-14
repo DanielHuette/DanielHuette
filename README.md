@@ -1,7 +1,6 @@
 ## Daniel Hütte
 
 **AI Agent Engineer** — Python, Multi-Agent-Systeme, RAG, MCP, LangChain, Anthropic- und OpenAI-Schnittstelle.
-Münster / Nordrhein-Westfalen / Remote.
 
 Quereinsteiger mit kaufmännisch-technischem Hintergrund: Ausbildung zum Industriekaufmann (IHK Nord Westfalen),
 AI-Engineering-Bootcamp bei Ironhack (Vollzeit, auf Englisch, April 2026).
