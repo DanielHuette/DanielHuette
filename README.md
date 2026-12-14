@@ -48,7 +48,7 @@ Ein Frage-und-Antwort-System auf Firmenunterlagen, bei dem die Zugriffsrechte in
 
 ### RepoCity
 
-**[RepoCity](https://repocity.io)**: KI-gestützte, automatisierte Unternehmenssoftware mit Kundenverwaltung, Rechnungen, Marketing, der KI-Sekretärin Mia und dem RadarAuditor (Sichtbarkeitsprüfung für örtliche Betriebe bei Google und KI-Assistenten, 108 Prüfungen in 14 Bereichen).
+**[RepoCity](https://repocity.io)**: KI-gestützte, automatisierte Unternehmenssoftware mit Kundenverwaltung, Rechnungen, Marketing, der KI-Sekretärin Mia und dem RadarAuditor (Sichtbarkeitsprüfung für örtliche Betriebe bei Google und KI-Assistenten, 70 Prüfungen in 6 Bereichen).
 
 **[Automatisierungsbeispiele](https://automatisierung.repocity.io)** · [Repository](https://github.com/DanielHuette/Automatisierungsbeispiele)
 
